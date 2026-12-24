@@ -1,201 +1,235 @@
-# 👋 Hey There! I'm Gadhe Harshavardhini
 
-\<h3 align="center">
-&#x20; 🚀 Aspiring Data Analyst | Machine Learning Engineer | Software Developer | Python Developer
-\</h3>
+# 👋 Hello, I'm Gadhe Harshavardhini!
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&lines=Welcome+to+my+GitHub+Profile!;Python+Developer+%F0%9F%90%8D;Aspiring+Data+Analyst+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;Software+Developer+in+Progress+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=2500\&pause=800\&color=00D9FF\&center=true\&vCenter=true\&width=800\&lines=Welcome+to+my+GitHub+Profile!;Python+Developer+%F0%9F%90%8D;Aspiring+Data+Analyst+%F0%9F%93%8A;Machine+Learning+Enthusiast+%F0%9F%A4%96;Software+Developer+in+Progress+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8)" alt="Typing animation"/>
-\</p>
+<h3 align="center">🚀 Aspiring Data Analyst | Machine Learning Engineer | Software Developer | Python Developer</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Code%20%7C%20Learn%20%7C%20Build&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,100:764ba2\&height=200\&section=header\&text=Code%20%7C%20Learn%20%7C%20Build\&fontSize=38\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Python+Programming+%F0%9F%90%8D;Data+Analytics+%F0%9F%93%8A;Machine+Learning+%F0%9F%A4%96;Software+Development+%F0%9F%92%BB" alt="Typing SVG">
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME\&label=PROFILE+VIEWS\&color=blueviolet\&style=for-the-badge)" alt="Profile views"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/YOUR-GITHUB-USERNAME?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/YOUR-GITHUB-USERNAME?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=180&section=header&text=CODE%20%7C%20LEARN%20%7C%20BUILD&fontSize=35&fontColor=ffffff" width="100%" alt="Profile banner">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=for-the-badge&color=blueviolet" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/YOUR-GITHUB-USERNAME?style=for-the-badge&color=blue" alt="GitHub followers">
+</p>
 
 ---
 
 ## 🌟 About Me
 
-Hello! I'm **Gadhe Harshavardhini**, an enthusiastic engineering student at **Nalla Malla Reddy Engineering College**, passionate about programming, technology, data and innovation.
+Hello! I'm **Gadhe Harshavardhini**, an engineering student at **Nalla Malla Reddy Engineering College**.
 
-I enjoy learning new technologies, exploring programming concepts and developing my technical knowledge through practical projects.
+I am passionate about programming, data, technology and innovation. I enjoy learning new concepts, building projects and improving my technical skills.
 
-My main interests are Data Analytics, Machine Learning, Python Programming and Software Development.
+- 🎓 Engineering Student
+- 🐍 Learning Python Programming
+- 📊 Interested in Data Analytics
+- 🤖 Exploring Machine Learning and Artificial Intelligence
+- 💻 Interested in Software Development
+- 📚 Technical Blogger
+- 🌱 Always learning and improving
 
-- 🎓 Engineering Student at Nalla Malla Reddy Engineering College.
-- 🐍 Exploring Python Programming and its real-world applications.
-- 📊 Interested in Data Analytics and Data Visualization.
-- 🤖 Passionate about Artificial Intelligence and Machine Learning.
-- 💻 Exploring Software Development and problem-solving.
-- 📚 Writing technical blogs to share my learning journey.
-- 🌱 Continuously improving my programming and analytical skills.
-- 🎯 Working towards becoming a skilled technology professional.
+**My Goal:** To become a skilled Data Analyst, Machine Learning Engineer and Software Developer.
 
-**My philosophy:** Learn something new every day, practice consistently and turn knowledge into meaningful projects.
+---
 
 ## 💡 My Career Interests
 
-\<table> \<tr> \<th>Career Path\</th> \<th>My Focus Areas\</th> \<th>My Goal\</th> \</tr> \<tr> \<td>📊 Data Analyst\</td> \<td>Python, SQL, Excel, Power BI, Data Visualization\</td> \<td>Transform raw data into meaningful insights.\</td> \</tr> \<tr> \<td>🤖 Machine Learning Engineer\</td> \<td>Python, NumPy, Pandas, Scikit-learn, ML Algorithms\</td> \<td>Build intelligent data-driven applications.\</td> \</tr> \<tr> \<td>💻 Software Developer\</td> \<td>Java, Python, DSA, Git, Problem Solving\</td> \<td>Develop useful and efficient software applications.\</td> \</tr> \<tr> \<td>🐍 Python Developer\</td> \<td>Python, OOP, Automation, Libraries\</td> \<td>Create practical solutions using Python.\</td> \</tr> \</table>
+| Career | Technologies and Skills |
+|---|---|
+| 📊 Data Analyst | Python, SQL, Excel, Power BI |
+| 🤖 Machine Learning Engineer | Python, NumPy, Pandas, Scikit-learn |
+| 💻 Software Developer | Java, Python, Git, Problem Solving |
+| 🐍 Python Developer | Python, OOP, Automation |
 
-## 🛠️ Technical Skills & Technologies
+---
 
-### Programming Languages
+## 🛠️ Technical Skills
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python,java,c](https://skillicons.dev/icons?i=python,java,c)" />
-\</p>
+### 💻 Programming Languages
 
-### Data Analytics & Data Science
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,c" alt="Python Java C">
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoft-excel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\</p>
+### 📊 Data Analytics
 
-### Machine Learning & Artificial Intelligence
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+</p>
 
-\<p>
-\<img src="[https://img.shields.io/badge/Machine_Learning-Exploring-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-Exploring-8A2BE2?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Artificial_Intelligence-Learning-008B8B?style=for-the-badge](https://img.shields.io/badge/Artificial_Intelligence-Learning-008B8B?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Scikit--learn-Exploring-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-Exploring-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-\</p>
+### 🤖 Machine Learning
 
-### Web Development
+<p>
+  <img src="https://img.shields.io/badge/Machine_Learning-Learning-8A2BE2?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-Learning-008B8B?style=for-the-badge" alt="Artificial Intelligence">
+  <img src="https://img.shields.io/badge/Scikit--learn-Exploring-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,javascript](https://skillicons.dev/icons?i=html,css,javascript)" />
-\</p>
+### 🌐 Web Development
 
-### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" alt="HTML CSS JavaScript">
+</p>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,eclipse](https://skillicons.dev/icons?i=git,github,vscode,eclipse)" />
-\</p>
+### ⚙️ Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" alt="Git GitHub VS Code Eclipse">
+</p>
+
+---
 
 ## 📚 My Learning Journey
 
-I believe in continuous learning and improving my technical abilities through practical experience.
+| Subject | Topics |
+|---|---|
+| Python | Variables, Data Types, Operators, Lists, Tuples, Sets, Dictionaries, Functions |
+| SQL | Queries, Joins, Filtering, Aggregations |
+| Data Analytics | Data Cleaning, Analysis, Visualization |
+| Machine Learning | Regression, Classification, Clustering |
+| Java | Object-Oriented Programming |
+| Git & GitHub | Version Control, Branching, Pull Requests |
 
-| Area             | Learning Focus                                                |
-| ---------------- | ------------------------------------------------------------- |
-| Python           | Variables, Data Types, Operators, Collections, Functions, OOP |
-| SQL              | Queries, Joins, Filtering, Aggregations                       |
-| Data Analytics   | Data Cleaning, Analysis, Visualization                        |
-| Machine Learning | Regression, Classification, Clustering                        |
-| Java             | Object-Oriented Programming and Applications                  |
-| Git & GitHub     | Version Control and Collaboration                             |
+---
 
-## 🚀 Featured Projects
-
-I am building my technical portfolio through hands-on projects.
+## 🚀 My Projects
 
 ### 🐍 Python Programming
 
-- Practicing Python fundamentals and problem-solving.
-- Exploring lists, tuples, sets and dictionaries.
-- Understanding operators, functions and object-oriented programming.
+- Practicing Python fundamentals.
+- Learning Python data structures.
+- Exploring operators and functions.
+- Solving programming problems.
+
+**Technology:** Python
 
 ### 🎬 Java Movie Booking System
 
 - Developing a movie booking application.
-- Exploring seat selection functionality.
+- Working on the seat selection feature.
 - Practicing Java programming.
-- Learning Git and GitHub collaboration workflows.
+- Learning Git and GitHub workflows.
 
-### 📊 Data Analytics Projects
+**Technologies:** Java, Git, GitHub
 
-- Exploring data analysis using Python.
-- Learning data manipulation with Pandas and NumPy.
-- Working towards creating meaningful data visualizations.
+### 📊 Data Analytics
 
-**Explore my repositories:**
+- Exploring Python for data analysis.
+- Learning Pandas and NumPy.
+- Practicing SQL.
+- Exploring Power BI.
 
-\<p> \<a href="[https://github.com/YOUR-GITHUB-USERNAME?tab=repositories](https://github.com/YOUR-GITHUB-USERNAME?tab=repositories)"> \<img src="[https://img.shields.io/badge/Explore_My_Projects-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore_My_Projects-GitHub-181717?style=for-the-badge\&logo=github)"/> \</a> \</p>
+**Technologies:** Python, Pandas, NumPy, SQL, Power BI
 
-## ✍️ Technical Writing & Blogs
+<p align="center">
+  <a href="https://github.com/YOUR-GITHUB-USERNAME?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories">
+  </a>
+</p>
 
-I also enjoy sharing my knowledge through technical writing.
+---
 
-I believe explaining a concept in simple language is one of the best ways to understand it deeply.
+## ✍️ My Technical Blogs
 
-### My Medium Blog
+I enjoy sharing my knowledge and explaining technical concepts in simple language.
 
-📖 **Dictionary — Definition and Characteristics**
+### 📖 My First Medium Blog
 
-I have written about Python dictionaries, their characteristics and examples to make programming concepts easier to understand.
+**Dictionary — Definition and Characteristics**
 
-\<p> \<a href="[https://medium.com/@gadheharshavardhini43](https://medium.com/@gadheharshavardhini43)"> \<img src="[https://img.shields.io/badge/Read_My_Blogs-Medium-black?style=for-the-badge&logo=medium](https://img.shields.io/badge/Read_My_Blogs-Medium-black?style=for-the-badge\&logo=medium)"/> \</a> \</p>
+I wrote about Python dictionaries, their characteristics and simple examples.
 
-Topics I would like to explore:
+<p align="center">
+  <a href="https://medium.com/@gadheharshavardhini43/dictionary-definition-and-characteristics-1e4697f9d8c3">
+    <img src="https://img.shields.io/badge/Read_My_Blog-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Read Medium blog">
+  </a>
+</p>
 
-- Python Programming Fundamentals
-- Python Data Structures
-- Python Operators
-- Data Analytics Concepts
-- Machine Learning Fundamentals
-- Software Development
+---
 
-## 📊 GitHub Analytics Dashboard
+## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github\&include_all_commits=true)" height="180" alt="GitHub statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Most used languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top languages">
+</p>
 
-### 🔥 Contribution Streak
+## 🔥 GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true&border_radius=10](https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME\&theme=tokyonight\&hide_border=true\&border_radius=10)" width="75%" alt="GitHub streak"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
 
-### 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=YOUR-GITHUB-USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4](https://github-profile-trophy.vercel.app/?username=YOUR-GITHUB-USERNAME\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=10\&row=2\&column=4)" width="100%" alt="GitHub trophies"/>
-\</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=YOUR-GITHUB-USERNAME&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies">
+</p>
 
-## 🐍 My GitHub Contribution Graph
+---
 
-To add an animated contribution snake, you can configure the GitHub Actions workflow from the Platane/snk project:
+## 🐍 Contribution Snake
 
-[https://github.com/Platane/snk](https://github.com/Platane/snk)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake.svg" alt="Contribution snake">
+</p>
 
-Once configured, add the generated SVG to your profile:
+*Set up the animation using [Platane/snk](https://github.com/Platane/snk).*
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME/output/github-contribution-grid-snake.svg)" alt="GitHub contribution snake"/> \</p>
+---
 
 ## 🎯 My Future Goals
 
-- [ ] Strengthen Python programming fundamentals.
-- [ ] Master SQL and database concepts.
-- [ ] Learn advanced Excel and Power BI.
-- [ ] Develop real-world Data Analytics projects.
-- [ ] Understand Machine Learning algorithms.
-- [ ] Build practical Machine Learning applications.
-- [ ] Improve Java and Software Development skills.
+- [ ] Improve Python programming skills.
+- [ ] Learn SQL and database management.
+- [ ] Master Excel and Power BI.
+- [ ] Build Data Analytics projects.
+- [ ] Learn Machine Learning algorithms.
+- [ ] Develop real-world applications.
+- [ ] Improve Java and software development skills.
 - [ ] Contribute to open-source projects.
 - [ ] Publish more technical blogs.
-- [ ] Build a strong professional GitHub portfolio.
+
+---
 
 ## 🌐 Connect With Me
 
-I'm always interested in learning, sharing knowledge and connecting with people who love technology.
+<p align="center">
+  <a href="https://github.com/YOUR-GITHUB-USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://medium.com/@gadheharshavardhini43">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium">
+  </a>
+</p>
 
-\<p align="center"> \<a href="[https://github.com/YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://medium.com/@gadheharshavardhini43](https://medium.com/@gadheharshavardhini43)"> \<img src="[https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white](https://img.shields.io/badge/Medium-000000?style=for-the-badge\&logo=medium\&logoColor=white)"/> \</a> \</p>
+---
 
-## 💬 A Quote I Believe In
+## 💜 My Inspiration
 
-\<p align="center">   \<i>"Great things are not built in a day. They are built through consistency, curiosity and continuous learning."\</i> \</p>
+<p align="center">
+  <i>"Success is the sum of small efforts repeated day in and day out."</i>
+</p>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&pause=1000\&color=9B59B6\&center=true\&vCenter=true\&width=600\&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1)" alt="Closing animation"/> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9B59B6&center=true&vCenter=true&width=600&lines=Keep+Learning+%F0%9F%93%9A;Keep+Building+%F0%9F%9A%80;Keep+Growing+%F0%9F%8C%B1" alt="Closing animation">
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:667eea,100:764ba2\&height=120\&section=footer)" width="100%"/> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=120&section=footer" width="100%" alt="Footer">
+</p>
 
-\<h3 align="center">⭐ Thank You for Visiting My Profile! ⭐\</h3>
+<h3 align="center">⭐ Thank You for Visiting My Profile! ⭐</h3>
 
-\<p align="center">
-&#x20; Let's Learn, Create, Innovate and Grow Together! 💜
-\</p>
+<p align="center">Let's Learn, Create, Innovate and Grow Together! 💜</p>
