@@ -1,7 +1,7 @@
 
-# 👋 Hello, I'm Gadhe Harshavardhini!
+#  Hello, I'm Gadhe Harshavardhini!
 
-<h3 align="center">🚀 Aspiring Data Analyst | Machine Learning Engineer | Software Developer | Python Developer</h3>
+<h3 align="center"> Aspiring Data Analyst | Machine Learning Engineer | Software Developer | Python Developer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Python+Programming+%F0%9F%90%8D;Data+Analytics+%F0%9F%93%8A;Machine+Learning+%F0%9F%A4%96;Software+Development+%F0%9F%92%BB" alt="Typing SVG">
